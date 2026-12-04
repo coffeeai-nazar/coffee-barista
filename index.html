@@ -72,6 +72,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 .ln .lt{flex:1;min-width:0}.ln small{display:block;color:var(--mut);font-size:12.5px}
 .q{display:flex;align-items:center;gap:6px}.q button{width:46px;height:46px;border-radius:13px;border:1px solid var(--line);background:var(--card2);font-size:20px;line-height:1}.q b{min-width:22px;text-align:center;font-size:18px}
 .pr{width:76px;text-align:right;font-weight:800;font-size:17px}
+ .del{flex:none;width:44px;height:44px;min-width:44px;border-radius:12px;border:1px solid #6a2f27;background:var(--nobg);color:var(--no);font-size:21px;line-height:1;display:grid;place-items:center;padding:0;cursor:pointer}.del:active{filter:brightness(1.25)}
 .mods{background:var(--card2);border:1px solid #4a3a2a;border-radius:16px;padding:12px 12px 8px;margin:8px 0 10px}
 .mods .g{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:7px}.mods .g:last-child{margin-bottom:0}
 .mods .mt{font-weight:800;font-size:14px;color:var(--ac);margin-bottom:8px}.mods label{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;width:100%}
@@ -168,7 +169,7 @@ html,body{overflow-x:hidden}
  .row{grid-template-columns:minmax(0,1fr)!important}.row .rt{justify-content:space-between}.row .dn{flex:1;width:auto!important}
  .tiles5{grid-template-columns:repeat(4,1fr)!important}
  .pay button{font-size:18px;min-height:68px}.tot span:last-child{font-size:26px}
- .ln .tune{display:none}.pr{width:64px}
+ .ln .tune{display:none}.pr{width:58px;font-size:16px}.ln{gap:6px;padding:8px 4px}.q{gap:4px}.q button{width:44px;height:44px}.q b{min-width:18px}
  .rc{grid-template-columns:52px minmax(0,1fr) auto}.rc .pm{display:none}
  .ctrl .sp{display:none}.cbox{flex:1 1 100%}
  .sq{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}.s .e{font-size:34px}.s.cat .e{font-size:42px}.s.cat .n{font-size:16px}
@@ -377,12 +378,13 @@ function cartSum(){return cart.reduce(function(a,l){return a+lp(l)*l.q},0)}
 function ord(){var el=$('ord');
  if(!cart.length){el.innerHTML='<h3>Замовлення<span>порожнє</span></h3><div class="empty" style="flex:1;display:grid;place-content:center">Оберіть категорію зліва<br>або знайдіть позицію пошуком<br><br><small style="color:var(--mut)">Один тап по позиції додає її.<br>Тап по рядку відкриває розмір, молоко, добавки.</small></div>';return}
  var sum=cartSum();
- var lines=cart.map(function(l,i){return '<div class="ln'+(i===sel?' sel':'')+'" data-i="'+i+'"><div class="lt"><b>'+esc(l.n)+'</b><small>'+esc(ltxt(l)||'стандарт')+'</small></div><button class="tune" data-t="'+i+'">✎ Змінити</button><span class="q"><button data-d="-1" data-i="'+i+'">−</button><b>'+l.q+'</b><button data-d="1" data-i="'+i+'">+</button></span><span class="pr">'+lp(l)*l.q+' ₴</span></div>'}).join('');
+ var lines=cart.map(function(l,i){return '<div class="ln'+(i===sel?' sel':'')+'" data-i="'+i+'"><div class="lt"><b>'+esc(l.n)+'</b><small>'+esc(ltxt(l)||'стандарт')+'</small></div><button class="tune" data-t="'+i+'">✎ Змінити</button><span class="q"><button data-d="-1" data-i="'+i+'">−</button><b>'+l.q+'</b><button data-d="1" data-i="'+i+'">+</button></span><span class="pr">'+lp(l)*l.q+' ₴</span><button class="del" data-x="'+i+'" title="Прибрати позицію" aria-label="Прибрати «'+esc(l.n)+'» із замовлення">🗑</button></div>'}).join('');
  el.innerHTML='<h3>Замовлення<span><button class="clr" id="clr">Очистити</button></span></h3><div class="lines">'+lines+'</div><input class="ph" id="phone" inputmode="tel" autocomplete="off" placeholder="⭐ Телефон гостя для бонусів (необов’язково)" value="'+esc(phv)+'"><div class="ft"><div class="opt"><button class="'+(opt==='here'?'on':'')+'" data-p="here">🪑 На місці</button><button class="'+(opt==='go'?'on':'')+'" data-p="go">🥡 Із собою</button></div><div class="tot"><span>Разом<small id="bonh" style="display:block;color:var(--ok);font-size:12.5px;font-weight:600;min-height:15px"></small></span><span>'+sum+' ₴</span></div><div class="pay"><button class="c" data-pay="картка"'+(paying?' disabled':'')+'>💳 Картка</button><button class="g" data-pay="готівка"'+(paying?' disabled':'')+'>💵 Готівка</button></div></div>';
  bonusHint();
  el.querySelectorAll('.ln').forEach(function(e){e.onclick=function(){sel=+e.dataset.i;modSheet(sel)}});
  el.querySelectorAll('.tune').forEach(function(b){b.onclick=function(ev){ev.stopPropagation();sel=+b.dataset.t;modSheet(sel)}});
  el.querySelectorAll('.q button').forEach(function(b){b.onclick=function(ev){ev.stopPropagation();var i=+b.dataset.i;cart[i].q+=+b.dataset.d;if(cart[i].q<1){cart.splice(i,1);sel=cart.length-1}else sel=i;left();ord()}});
+ el.querySelectorAll('.del').forEach(function(b){b.onclick=function(ev){ev.stopPropagation();cart.splice(+b.dataset.x,1);sel=cart.length?Math.min(sel,cart.length-1):-1;if(!cart.length){phv='';phInfo=null}left();ord()}});
  el.querySelectorAll('.opt button').forEach(function(b){b.onclick=function(){opt=b.dataset.p;ord()}});
  $('phone').oninput=function(){phv=this.value;phoneLookup()};
  $('clr').onclick=function(){cart=[];sel=-1;phv='';phInfo=null;left();ord()};
