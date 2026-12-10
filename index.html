@@ -153,6 +153,12 @@ html,body{overflow-x:hidden}
 .keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.keys button{min-height:76px;border-radius:20px;border:1px solid var(--line);background:var(--card2);font-size:30px;font-weight:700;touch-action:manipulation}.keys button:active{background:#2f2418;transform:scale(.97)}.keys .ok{background:var(--ac);color:#1a1108;border-color:var(--ac);font-size:22px;font-weight:800}.keys .bs{font-size:24px;color:var(--mut)}.keys button:disabled{opacity:.5}
 .net{display:block;color:var(--no);font-size:11px;font-weight:700;white-space:nowrap}
 .toast.err{border-color:var(--no)}
+.netb{display:flex;align-items:center;gap:12px;border-radius:16px;padding:10px 14px;margin-bottom:10px;border:2px solid #c0392b;background:#4a1712;color:#fff}
+.netb[hidden]{display:none}.netb .ic{font-size:24px}.netb .tx{flex:1;min-width:0}.netb b{display:block;font-size:16.5px}.netb small{display:block;color:#f3c6bb;font-size:12.5px;margin-top:2px}
+.netb .qn{background:#fff;color:#4a1712;border-radius:99px;padding:6px 12px;font-weight:800;white-space:nowrap;font-size:14px}
+.netb.ok{background:var(--okbg);border-color:var(--ok)}.netb.ok small{color:var(--ok)}.netb.snd{background:var(--waitbg);border-color:var(--ac)}.netb.snd small{color:var(--wait)}.netb.snd .qn{color:#3a2a12}
+body.off #v-on button:not(#fqx),body.off #v-bk #ab,body.off #v-bk #nb,body.off #v-bk #bd button,body.off #v-st #stg button,body.off #v-st #sbar button{opacity:.38;filter:grayscale(1);cursor:not-allowed}
+.rc.pend{background:#2a1f12}.rc.pend .m{color:var(--wait)}.rc.bad{background:var(--nobg)}.rc.bad .m{color:var(--no)}.rc .qa{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.rc .qa .mini{min-height:34px;padding:4px 10px}
 .sheet textarea{width:100%;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px;min-height:110px;resize:vertical;font:inherit;color:inherit}
 .gift{color:var(--ok);font-size:13px;margin:0 2px 10px}
 .pay button:disabled{opacity:.55}
@@ -176,6 +182,27 @@ html,body{overflow-x:hidden}
  .bct{font-size:36px!important}.inf{grid-template-columns:1fr}
  .pre .l{flex-wrap:wrap}
 }
+/* 10.12 видача: готові / видані / пошук */
+.fnd{position:relative;margin:0 0 14px}.fnd input{width:100%;min-height:54px;border-radius:16px;border:2px solid var(--line);background:var(--card);color:var(--tx);font-size:18px;font-weight:600;padding:0 52px 0 16px;outline:none;-webkit-appearance:none;appearance:none}.fnd input:focus{border-color:var(--ac)}.fnd input::-webkit-search-cancel-button{display:none}
+.fnd button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:12px;border:0;background:var(--card2);color:var(--mut);font-size:16px}
+.sec h3 em.rdn{background:var(--ac);color:#1a1108;font-weight:800;font-size:13px}
+.rd{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--ok);border-radius:16px;padding:10px 12px}
+.rd.old{border-color:#6a2f27;border-left-color:var(--no);background:#21140f}
+.rd .bn{font-size:34px;font-weight:900;letter-spacing:.02em;line-height:1;min-width:84px;text-align:center}
+	.rd .rwho{font-size:17px;font-weight:800;overflow-wrap:anywhere}.rd .its3{font-size:13.5px;color:var(--mut);margin-top:3px;line-height:1.3;overflow-wrap:anywhere}
+.rd .wt{font-size:12.5px;color:var(--mut);margin-top:4px}.rd.old .wt{color:var(--no);font-weight:800}
+.rd .pm2{display:inline-block;margin-top:6px;font-weight:800;border-radius:10px;padding:4px 10px;font-size:14px}
+.rd .pm2.on{background:var(--okbg);color:var(--ok);border:1px solid #2c5a4b}
+.rd .pm2.cash{background:#F0B04E;color:#1a1108;font-size:17px;padding:6px 12px;border:0;box-shadow:0 0 0 3px #f0b04e55}
+.rd .pm2.rf{background:var(--nobg);color:var(--no);border:1px solid #5a2c22}
+.rd .iss2{border:0;border-radius:14px;background:var(--ok);color:#0b2118;font-weight:900;font-size:17px;min-height:54px;padding:0 18px;white-space:nowrap}
+.rd .rst2{font-size:13px;font-weight:800;border-radius:10px;padding:6px 10px;background:var(--card2);color:var(--mut);white-space:nowrap;text-align:center}
+.rd.rdx{border-left-color:#4a4038;opacity:.85}.rd.rdx .bn{font-size:24px}
+.rd mark,.row mark{background:#F0B04E;color:#1a1108;border-radius:4px;padding:0 2px}
+.iss summary{cursor:pointer;list-style:none;padding:10px 12px;border:1px dashed var(--line);border-radius:14px;color:var(--mut)}.iss summary::-webkit-details-marker{display:none}.iss summary:before{content:'▸ ';color:var(--mut)}.iss[open] summary:before{content:'▾ '}
+.sst{display:inline-block;font-size:12.5px;font-weight:800;border-radius:8px;padding:2px 8px;margin-bottom:4px}.sst.prep{background:var(--bluebg);color:var(--blue)}.sst.wait{background:var(--waitbg);color:var(--wait)}.sst.iss{background:var(--okbg);color:var(--ok)}.sst.unc{background:var(--nobg);color:var(--no)}
+.fres-h{font-size:13px;color:var(--mut);margin:0 0 8px}.nf{text-align:center;padding:26px 10px;border:1px dashed var(--line);border-radius:14px}.nf b{display:block;font-size:17px;margin-bottom:4px}.nf span{color:var(--mut);font-size:14px}
+@media(max-width:700px){.rd{grid-template-columns:auto minmax(0,1fr);gap:10px}.rd .bn{font-size:28px;min-width:64px}.rd .act3{grid-column:1/-1}.rd .iss2{width:100%}.rd .rst2{display:block}.fnd input{font-size:17px}}
 /* 09.12 онлайн-оплата: зелене — оплачено в застосунку (на касі нічого не брати), жовте — платить на місці */
 .pay{display:inline-block;font-weight:800;border-radius:7px;padding:2px 6px;font-size:11.5px!important;line-height:1.35;margin-top:3px!important;white-space:nowrap;letter-spacing:-.01em}
 .pay.on{background:var(--okbg);color:var(--ok);border:1px solid #2c5a4b}
@@ -209,6 +236,7 @@ html,body{overflow-x:hidden}
  <button class="ib" id="out">⎋<span class="lbl"> Вийти</span></button>
  <div class="clock"><b id="clk">--:--</b><span id="dte"></span><span class="net" id="net" hidden>немає зв’язку</span></div>
 </div>
+<div class="netb" id="netb" hidden role="status" aria-live="polite"></div>
 <div id="bnr"></div>
 
 <section id="v-till"><div class="till">
@@ -221,8 +249,14 @@ html,body{overflow-x:hidden}
   <div class="cbox"><div><b>Приймати нічого не треба</b>онлайн-замовлення приходять самі, зі звуком</div></div>
   <div class="cbox"><div><b>Очікування для клієнтів</b>видно в Mini App, хв</div><div class="seg" id="wt"></div></div>
  </div>
- <div class="sec"><h3>🛎 Замовлення з Mini App <em id="n1"></em></h3><div class="ol" id="k1"></div><div class="hint" style="margin-top:10px">Найстаріші зверху. Натисніть «Готово», коли замовлення готове: гостю одразу прийде повідомлення в Telegram, а рядок зникне зі списку.</div></div>
+ <div class="fnd"><input id="fq" type="search" placeholder="🔎 Знайти замовлення" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Знайти замовлення: номер, ім'я, останні цифри телефону або позиція"><button id="fqx" hidden aria-label="Очистити пошук">✕</button></div>
+ <div id="fres" class="sec" hidden></div>
+ <div id="onmain">
+ <div class="sec"><h3>🛎 Замовлення з Mini App <em id="n1"></em></h3><div class="ol" id="k1"></div><div class="hint" style="margin-top:10px">Найстаріші зверху. Натисніть «Готово», коли замовлення готове: гостю одразу прийде повідомлення в Telegram, а замовлення перейде в «Готові, чекають видачі».</div></div>
+ <div class="sec"><h3>🛍 Готові, чекають видачі <em class="rdn" id="nr">0</em></h3><div class="ol" id="kr"></div><div class="hint" style="margin-top:8px">Гість називає номер або ім'я. Віддали замовлення — натисніть «Видано». Хто не забрав до 05:00, позначиться «не забрали».</div></div>
  <div class="sec"><h3 id="pt">📅 Передзамовлення <em id="np"></em></h3><div class="pre" id="pre"></div><div class="hint" style="margin-top:8px">Самі потрапляють у список за 15 хв до вказаного часу. Кнопкою можна запустити раніше.</div></div>
+ <details class="sec iss" id="iss"><summary><h3 style="display:inline-flex;margin:0">✅ Видані сьогодні <em id="ni">0</em></h3></summary><div class="ol" id="ki" style="margin-top:10px"></div></details>
+ </div>
 </section>
 
 <section id="v-bk" hidden>
@@ -253,7 +287,8 @@ html,body{overflow-x:hidden}
 'use strict';
 /* Coffee AI · екран баристи. Дані: n8n «Coffee AI – Barista API» (вхід за PIN, токен баристи). */
 var API='https://exponent-energize-donated.ngrok-free.dev/webhook/barista/';
-var LSK={tok:'cai_bar_token',snd:'cai_bar_sound',seen:'cai_bar_seen'};
+var APP_VER='2026-12-11a';
+var LSK={tok:'cai_bar_token',snd:'cai_bar_sound',seen:'cai_bar_seen',menu:'cai_bar_menu',state:'cai_bar_state',stateT:'cai_bar_state_t',queue:'cai_bar_queue',peak:'cai_bar_qpeak'};
 var TZ='Europe/Kyiv';
 function $(id){return document.getElementById(id)}
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -287,15 +322,18 @@ document.addEventListener('pointerdown',function(){unlockAudio();wake()},{passiv
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'){wake();if(TOKEN&&started)poll()}});
 
 /* ---- API ---- */
-function req(ep,body){
+function req(ep,body,ms){
  var h={'Content-Type':'application/json','ngrok-skip-browser-warning':'1'};if(TOKEN)h.Authorization='Bearer '+TOKEN;
- return fetch(API+ep,{method:'POST',headers:h,body:JSON.stringify(body||{}),cache:'no-store'}).then(function(r){
+ var ctl=window.AbortController?new AbortController():null,tm=ctl?setTimeout(function(){ctl.abort()},ms||(ep==='state'?12000:25000)):0;
+ return fetch(API+ep,{method:'POST',headers:h,body:JSON.stringify(body||{}),cache:'no-store',signal:ctl?ctl.signal:undefined}).then(function(r){clearTimeout(tm);
   return r.text().then(function(t){var j={};try{j=t?JSON.parse(t):{}}catch(e){j={}}
    if(r.status===401&&ep!=='login'){logout('Сесію завершено. Увійдіть знову за PIN.');var a=new Error(j.error||'Потрібен вхід за PIN.');a.auth=true;throw a}
    if(!r.ok||j.ok===false){var er=new Error(j.error||('Помилка сервера ('+r.status+')'));er.status=r.status;er.data=j;throw er}
    return j})
- },function(){throw new Error('Немає зв’язку з сервером. Перевірте інтернет.')})}
-function act(action,params){gen++;return req('do',Object.assign({action:action},params||{})).then(function(r){gen++;refresh();return r},function(e){gen++;refresh();throw e})}
+ },function(){clearTimeout(tm);var e=new Error('Немає зв’язку з сервером. Перевірте інтернет.');e.net=true;throw e})}
+/* відповідь не від нашого сервера (ngrok без n8n, 5xx без JSON) — це теж «немає зв'язку» */
+function netLike(e){return !!e&&!e.auth&&(e.net||!e.data||!e.data.error)}
+function act(action,params){if(OFF&&action!=='pos.create')return Promise.reject(new Error(NOACT));gen++;return req('do',Object.assign({action:action},params||{})).then(function(r){gen++;refresh();return r},function(e){gen++;refresh();throw e})}
 
 /* ---- вхід за PIN ---- */
 var pin='',logging=false;
@@ -308,18 +346,70 @@ function doLogin(){if(pin.length<4){$('lerr').textContent='PIN — від 4 до
  $('keys').querySelectorAll('button').forEach(function(b){b.onclick=function(){pinKey(b.dataset.k)}});
  document.addEventListener('keydown',function(e){if($('login').hidden)return;if(/^\d$/.test(e.key))pinKey(e.key);else if(e.key==='Backspace')pinKey('bs');else if(e.key==='Enter')pinKey('ok')})})();
 function showLogin(msg){$('app').hidden=true;$('login').hidden=false;$('layer').innerHTML='';$('lerr').textContent=msg||'';pin='';pinUI()}
-function logout(msg){TOKEN='';lsSet(LSK.tok,null);started=false;S=null;stopAlert();showLogin(msg)}
-$('out').onclick=function(){confirmSheet('Вийти з екрана баристи?','Щоб повернутися, знадобиться PIN.','Вийти',function(){logout('Ви вийшли. Введіть PIN, щоб увійти знову.')})};
+function logout(msg){TOKEN='';lsSet(LSK.tok,null);lsSet(LSK.state,null);lsSet(LSK.stateT,null);lastSJ='';started=false;S=null;clearInterval(hbTimer);stopAlert();showLogin(msg)}
+$('out').onclick=function(){var n=pendN();confirmSheet('Вийти з екрана баристи?','Щоб повернутися, знадобиться PIN.'+(n?' На планшеті '+n+' '+plural(n,'замовлення','замовлення','замовлень')+' чекають на відправку: вони збережуться й відправляться після входу.':''),'Вийти',function(){logout('Ви вийшли. Введіть PIN, щоб увійти знову.')})};
 
 /* ---- старт і опитування ---- */
 var timer=null,menuTimer=null;
 function start(){$('login').hidden=true;$('app').hidden=false;started=true;try{seen=JSON.parse(lsGet(LSK.seen)||'{}')||{}}catch(e){seen={}}
+ fromCache();qLoad();clearInterval(hbTimer);hbTimer=setInterval(sendHb,60e3);setTimeout(sendHb,3000);
  loadMenu();poll();clearInterval(timer);timer=setInterval(poll,5000);clearInterval(menuTimer);menuTimer=setInterval(loadMenu,5*60e3);go(view)}
-function loadMenu(){if(!TOKEN)return;return req('menu').then(function(j){M=j;buildMenu();if(view==='till')left();if(view==='st')stl()},function(e){if(!M&&!e.auth){$('lbody').innerHTML='<div class="empty" style="grid-column:1/-1">Не вдалося завантажити меню.<br><small>'+esc(e.message)+'</small><br><br><button class="mini" id="mre">Спробувати ще</button></div>';var b=$('mre');if(b)b.onclick=loadMenu}})}
+function loadMenu(){if(!TOKEN)return;return req('menu').then(function(j){M=j;lsSet(LSK.menu,JSON.stringify(j));buildMenu();if(view==='till')left();if(view==='st')stl()},function(e){if(!M&&!e.auth){$('lbody').innerHTML='<div class="empty" style="grid-column:1/-1">Не вдалося завантажити меню.<br><small>'+esc(e.message)+'</small><br><br><button class="mini" id="mre">Спробувати ще</button></div>';var b=$('mre');if(b)b.onclick=loadMenu}})}
 function refresh(){if(polling)pollAgain=true;else poll()}
 function poll(){if(!TOKEN||!started)return;if(polling){pollAgain=true;return}polling=true;var g=gen;
- req('state').then(function(j){if(g!==gen){pollAgain=true;return}S=j;setNet(true);onState()},function(e){if(!e.auth)setNet(false)}).then(function(){polling=false;if(pollAgain){pollAgain=false;setTimeout(poll,150)}})}
-function setNet(ok){$('net').hidden=ok}
+ req('state').then(function(j){if(g!==gen){pollAgain=true;setNet(true);return}S=j;saveState(j);setNet(true);onState();flush()},function(e){if(!e.auth)setNet(false)}).then(function(){polling=false;if(pollAgain){pollAgain=false;setTimeout(poll,150)}})}
+function setNet(ok){if(ok){nfail=0;lastOk=Date.now();if(OFF){OFF=false;netChanged()}}else{nfail++;if(!OFF&&(nfail>=2||navigator.onLine===false)){OFF=true;netChanged()}}$('net').hidden=!OFF;netUI()}
+
+/* ---- офлайн ---- */
+var OFF=false,nfail=0,lastOk=0,okUntil=0,okT=null,Q=[],flushing=false,sentN=0,hbTimer=null,lastSJ='',qPeak=+lsGet(LSK.peak)||0;
+var NOACT='Без зв’язку це недоступно. Каса працює: замовлення збережуться на планшеті й відправляться, коли зв’язок повернеться.';
+function pendN(){return Q.filter(function(o){return o.st!=='bad'}).length}
+function setPeak(n){qPeak=n;lsSet(LSK.peak,n?String(n):null)}
+function saveState(j){var sj=JSON.stringify(j);lsSet(LSK.stateT,String(Date.now()));if(sj!==lastSJ){lastSJ=sj;lsSet(LSK.state,sj)}}
+/* остання копія меню й стану з планшета: каса й «Чеки» працюють і без зв'язку (стан — не старший за 12 год) */
+function fromCache(){try{if(!M){var m=JSON.parse(lsGet(LSK.menu)||'null');if(m&&m.items){M=m;M.__c=1;buildMenu()}}}catch(e){}
+ try{var t=+lsGet(LSK.stateT)||0;if(!S&&t&&Date.now()-t<12*3600e3){var s=JSON.parse(lsGet(LSK.state)||'null');if(s){S=s;lastOk=t;onState(true)}}}catch(e){}}
+function netChanged(){document.body.classList.toggle('off',OFF);
+ if(!OFF){okUntil=Date.now()+1500;clearTimeout(okT);okT=setTimeout(netUI,1600);sendHb();flush();if(!M||M.__c)loadMenu()}
+ if(view==='till'){ord()}else if(view==='rc'){rcr()}}
+function netUI(){var b=$('netb');if(!b)return;var n=pendN(),bad=Q.length-n,cls='',ic='',t='',s='',qn='';
+ if(OFF){ic='📡';t='Немає зв’язку. Онлайн-замовлення не надходять. Каса працює.';s='Деякі дії недоступні без зв’язку: стоп-лист, броні, «Готово» й «Видано», час очікування.'+(lastOk?' Дані на '+hm(lastOk)+'.':'');qn=n?'⏳ Чекає на відправку: '+n:''}
+ else if(Date.now()<okUntil){cls='ok';ic='✅';t='Зв’язок відновлено';s=n?'Відправляю замовлення з каси: '+n:'Усе синхронізовано'}
+ else if(n){cls='snd';ic='⏳';t='Відправляю замовлення з каси на сервер';s='По одному, у порядку створення. Нічого не губиться.';qn='Чекає на відправку: '+n}
+ else if(bad){cls='snd';ic='⚠️';t='Сервер не прийняв '+bad+' '+plural(bad,'замовлення','замовлення','замовлень')+' з каси';s='Відкрийте «Чеки», щоб повторити або видалити.'}
+ if(!ic){b.hidden=true;b.innerHTML='';return}
+ b.className='netb'+(cls?' '+cls:'');b.hidden=false;b.innerHTML='<span class="ic">'+ic+'</span><span class="tx"><b>'+esc(t)+'</b><small>'+esc(s)+'</small></span>'+(qn?'<span class="qn">'+esc(qn)+'</span>':'')}
+window.addEventListener('offline',function(){nfail=Math.max(nfail,1);setNet(false)});
+window.addEventListener('online',function(){if(TOKEN&&started)poll()});
+/* без зв'язку кнопки, що працюють лише із сервером, неактивні: дотик пояснює чому */
+document.addEventListener('click',function(e){if(!OFF||!e.target.closest)return;var t=e.target.closest('#v-on button,#v-bk #ab,#v-bk #nb,#v-bk #bd button,#v-st #stg button,#v-st #sbar button');if(!t||t.id==='fqx')return;e.preventDefault();e.stopPropagation();toast(NOACT,1)},true);
+
+/* черга каси: IndexedDB (запасний варіант — localStorage), запис — до показу «збережено» */
+var DBP=null;
+function qdb(){if(!DBP)DBP=new Promise(function(res){try{var r=indexedDB.open('cai_bar',1);r.onupgradeneeded=function(){r.result.createObjectStore('q',{keyPath:'cid'})};r.onsuccess=function(){res(r.result)};r.onerror=function(){res(null)};r.onblocked=function(){res(null)}}catch(e){res(null)}});return DBP}
+function qLS(){try{return JSON.parse(lsGet(LSK.queue)||'[]')||[]}catch(e){return []}}
+function qTx(mode,fn){return qdb().then(function(db){if(!db)return Promise.reject(new Error('no idb'));return new Promise(function(res,rej){var tx=db.transaction('q',mode),st=tx.objectStore('q'),out=fn(st);tx.oncomplete=function(){res(out&&out.result)};tx.onerror=tx.onabort=function(){rej(tx.error||new Error('idb'))}})})}
+function qPut(o){var c=Object.assign({},o);if(c.st==='sending')c.st='wait';return qTx('readwrite',function(st){return st.put(c)}).then(function(){var l=qLS().filter(function(x){return x.cid!==o.cid});if(l.length!==qLS().length)lsSet(LSK.queue,l.length?JSON.stringify(l):null)},function(){var l=qLS().filter(function(x){return x.cid!==o.cid});l.push(c);lsSet(LSK.queue,JSON.stringify(l))})}
+function qDel(cid){var l=qLS().filter(function(x){return x.cid!==cid});lsSet(LSK.queue,l.length?JSON.stringify(l):null);return qTx('readwrite',function(st){return st.delete(cid)}).catch(function(){})}
+function qLoad(){return qTx('readonly',function(st){return st.getAll()}).catch(function(){return []}).then(function(a){var m={};(a||[]).concat(qLS()).forEach(function(o){if(o&&o.cid)m[o.cid]=o});
+ Q=Object.keys(m).map(function(k){var o=m[k];if(o.st==='sending')o.st='wait';o.next=0;return o}).sort(function(a,b){return a.ts-b.ts});if(pendN()>qPeak)setPeak(pendN());netUI();if(view==='rc')rcr();flush()})}
+function newCid(){var a='';try{var u=new Uint8Array(9);crypto.getRandomValues(u);for(var i=0;i<u.length;i++)a+=('0'+u[i].toString(16)).slice(-2)}catch(e){a=Math.random().toString(16).slice(2)+Math.random().toString(16).slice(2)}return 'b'+Date.now().toString(36)+a.slice(0,14)}
+function qAdd(o){Q.push(o);if(pendN()>qPeak)setPeak(pendN());netUI();return qPut(o)}
+/* відправка: по одному в порядку створення; той самий cid на сервері не створює дубль; невдача → пауза 5 с … 60 с */
+function flush(){if(flushing||OFF||!TOKEN||!started)return;var o=Q.filter(function(x){return x.st!=='bad'}).sort(function(a,b){return a.ts-b.ts})[0];if(!o)return;if((o.next||0)>Date.now())return;
+ flushing=true;o.st='sending';netUI();
+ req('do',{action:'pos.create',lines:o.lines,here:o.here,pay:o.pay,phone:o.phone,cid:o.cid,at:o.at,offline:true}).then(function(r){
+  return qDel(o.cid).then(function(){Q=Q.filter(function(x){return x.cid!==o.cid});sentN++})},function(e){
+  if(e.auth){o.st='wait';return}
+  var hard=!netLike(e)&&e.status>=400&&e.status<500&&e.status!==408&&e.status!==429&&!(e.data&&e.data.code==='in_progress');
+  if(hard){o.st='bad';o.err=e.message}else{o.st='wait';o.tries=(o.tries||0)+1;o.next=Date.now()+Math.min(60e3,5e3*Math.pow(2,o.tries-1));if(netLike(e))setNet(false)}
+  return qPut(o)}).then(function(){flushing=false;netUI();if(view==='rc')rcr();
+  if(pendN()&&!OFF){var nx=Q.filter(function(x){return x.st!=='bad'})[0];setTimeout(flush,Math.max(200,(nx&&nx.next||0)-Date.now()))}
+  else if(!pendN()&&sentN){toast('Замовлення з каси відправлено на сервер: '+sentN);sentN=0;gen++;refresh();sendHb()}})}
+function qRetry(cid){var o=Q.filter(function(x){return x.cid===cid})[0];if(!o)return;o.st='wait';o.tries=0;o.next=0;o.err='';qPut(o).then(function(){netUI();rcr();flush()})}
+function qDrop(cid){var o=Q.filter(function(x){return x.cid===cid})[0];if(!o)return;confirmSheet('Видалити чек з планшета?','Замовлення на '+o.total+' ₴ ('+hm(o.ts)+') не потрапить у звіти. Гроші, якщо їх узяли, врахуйте вручну.','Видалити',function(){qDel(cid).then(function(){Q=Q.filter(function(x){return x.cid!==cid});netUI();rcr()})})}
+/* «я живий» раз на хвилину: сервер пише власнику, якщо екран мовчить понад 5 хв у робочий час */
+function sendHb(){if(!TOKEN||!started)return;var n=pendN();req('hb',{queue:n,queuePeak:Math.max(qPeak,n),ver:APP_VER},10000).then(function(){if(!pendN())setPeak(0)},function(){})}
 
 /* ---- меню ---- */
 var CATS={'Часті':{e:'⭐',t:'#F0B04E'},'Кава':{e:'☕',t:'#C98B4E'},'Чай та какао':{e:'🍵',t:'#86D3B2'},'Холодні напої':{e:'🧊',t:'#8DB8F0'},'Сніданки':{e:'🍳',t:'#E8C46A'},'Випічка':{e:'🥐',t:'#D9A066'},'Десерти':{e:'🍰',t:'#E8967F'}};
@@ -339,12 +429,12 @@ function nav(){var c=S&&S.counts||{},B=[['till','Каса',0],['on','Онлай�
  $('nav').innerHTML=B.map(function(x){return '<button data-v="'+x[0]+'" class="'+(view===x[0]?'on':'')+(x[0]==='on'&&blink?' blink':'')+'">'+x[1]+(x[2]?'<b>'+x[2]+'</b>':'')+'</button>'}).join('');
  $('nav').querySelectorAll('button').forEach(function(e){e.onclick=function(){go(e.dataset.v)}})}
 function go(v){view=v;['till','on','bk','rc','st'].forEach(function(k){$('v-'+k).hidden=k!==v});if(v==='on')ack();lastSig={};nav();({till:till,on:onl,bk:bkr,rc:rcr,st:stl})[v]()}
-function onState(){var s={};(S.stop||[]).forEach(function(x){s[x.kind+'|'+x.ref]=x.name});var stopCh=JSON.stringify(s)!==JSON.stringify(STOP);STOP=s;
- alerts();nav();
+function onState(cached){if(S&&S.ready){var ids={};S.ready.forEach(function(o){ids[o.id]=1});Object.keys(goneR).forEach(function(k){if(!ids[k])delete goneR[k]})}var s={};(S.stop||[]).forEach(function(x){s[x.kind+'|'+x.ref]=x.name});var stopCh=JSON.stringify(s)!==JSON.stringify(STOP);STOP=s;
+ if(!cached)alerts();nav();
  if(view==='till'){if(stopCh)left()}
  else if(view==='on')onl();
  else if(view==='bk'){if(sig('bk',[S.bookings,S.auto,S.perHour,S.maxGuests,S.times,S.today]))bkr()}
- else if(view==='rc'){if(sig('rc',[S.receipts,S.shift]))rcr()}
+ else if(view==='rc'){if(sig('rc',[S.receipts,S.shift,Q.length]))rcr()}
  else if(view==='st'){if(stopCh)stl()}}
 function sig(k,v){var j=JSON.stringify(v);if(lastSig[k]===j)return false;lastSig[k]=j;return true}
 
@@ -399,9 +489,10 @@ function ord(){var el=$('ord');
  $('phone').oninput=function(){phv=this.value;phoneLookup()};
  $('clr').onclick=function(){cart=[];sel=-1;phv='';phInfo=null;left();ord()};
  el.querySelectorAll('.pay button').forEach(function(b){b.onclick=function(){pay(b.dataset.pay)}})}
-function phoneLookup(){var d=digits(phv);clearTimeout(phT);if(d.length<9){phInfo=null;bonusHint();return}if(phInfo&&phInfo.d===d){bonusHint();return}phInfo=null;bonusHint();
+function phoneLookup(){var d=digits(phv);clearTimeout(phT);if(OFF){bonusHint();return}if(d.length<9){phInfo=null;bonusHint();return}if(phInfo&&phInfo.d===d){bonusHint();return}phInfo=null;bonusHint();
  phT=setTimeout(function(){req('do',{action:'pos.phone',phone:phv}).then(function(r){if(digits(phv)!==d)return;phInfo={d:d,found:!!r.found,name:r.name||'',pp:r.pointsPer||(M&&M.pointsPer)||10};bonusHint()},function(){})},450)}
 function bonusHint(){var el=$('bonh');if(!el)return;var d=digits(phv),t='',c='var(--ok)';
+ if(OFF&&d.length>=9){el.textContent='⭐ Бонуси нарахуються після відправки';el.style.color='var(--wait)';return}
  if(d.length>=9&&phInfo&&phInfo.d===d){if(phInfo.found){var n=Math.floor(cartSum()/phInfo.pp);t=n>0?'⭐ +'+n+' '+plural(n,'бонус','бонуси','бонусів')+(phInfo.name?' · '+phInfo.name:''):'⭐ '+(phInfo.name||'Гість')+' · бонуси від '+phInfo.pp+' ₴'}else{t='Гостя з таким номером немає · без бонусів';c='var(--mut)'}}
  else if(d.length>=9)t='…';el.textContent=t;el.style.color=c}
 function grp(label,arr,line,key,group,single){return '<div class="g"><label>'+label+'</label>'+arr.map(function(o){var v=key==='addons'?o.id:o.l,on=single?line[key]===v:line.addons.indexOf(v)>-1,no=optOut(group,v);
@@ -417,11 +508,17 @@ function modSheet(i){var l=cart[i];if(!l)return;var it=lineItem(l),d=$('msh');
  d.querySelectorAll('.mods button').forEach(function(b){b.onclick=function(){var k=b.dataset.k,v=b.dataset.v;if(k==='addons'){var j=l.addons.indexOf(v);if(j>-1)l.addons.splice(j,1);else l.addons.push(v)}else l[k]=v;ord();modSheet(i)}})}
 function closeM(){var d=$('msh');if(d)d.remove();left();ord()}
 function pay(how){if(paying||!cart.length)return;paying=true;ord();var total=cartSum();
- act('pos.create',{lines:cart.map(function(l){return {id:l.id,size:l.size,milk:l.milk,addons:l.addons.slice(),q:l.q}}),here:opt==='here',pay:how==='картка'?'card':'cash',phone:phv.trim()}).then(function(r){
+ var q={cid:newCid(),at:new Date().toISOString(),ts:Date.now(),lines:cart.map(function(l){return {id:l.id,size:l.size,milk:l.milk,addons:l.addons.slice(),q:l.q}}),here:opt==='here',pay:how==='картка'?'card':'cash',how:how,phone:phv.trim(),total:total,
+  items:cart.map(function(l){var t=ltxt(l);return {n:l.n+(t?' ('+t+')':''),q:l.q}}),st:'wait',tries:0,next:0};
+ function saved(){paying=false;cart=[];sel=-1;phv='';phInfo=null;cat=null;qs='';opt='here';$('q').value='';left();
+  $('ord').innerHTML='<div class="okp"><div class="big2">⏳</div><b>Замовлення збережено на планшеті</b><span>'+total+' ₴ · '+how+' · відправиться на сервер, щойно з’явиться зв’язок'+(q.phone?' · бонуси гостю — після відправки':'')+'</span></div>';setTimeout(function(){if(!cart.length&&view==='till')ord()},2600)}
+ function keep(){qAdd(q).then(saved,function(){paying=false;ord();toast('Не вдалося зберегти замовлення на планшеті. Спробуйте ще раз.',1)})}
+ if(OFF){keep();return}
+ act('pos.create',{lines:q.lines,here:q.here,pay:q.pay,phone:q.phone,cid:q.cid}).then(function(r){
   var b=r.bonus?' · ⭐ +'+r.bonus+' '+plural(r.bonus,'бонус','бонуси','бонусів')+(r.guest?' ('+esc(r.guest)+')':''):'';if(r.phone_unknown)b+=' · номер не знайдено, без бонусів';if(r.gifts)b+=' · 🎁 гостю нараховано подарунок';
   paying=false;cart=[];sel=-1;phv='';phInfo=null;cat=null;qs='';opt='here';$('q').value='';left();
   $('ord').innerHTML='<div class="okp"><div class="big2">✅</div><b>Замовлення № '+esc(r.no)+' оплачено</b><span>'+(r.total!=null?r.total:total)+' ₴ · '+how+b+'</span></div>';setTimeout(function(){if(!cart.length&&view==='till')ord()},2200)
- },function(e){paying=false;ord();toast(e.message,1)})}
+ },function(e){if(netLike(e)){setNet(false);keep();return}paying=false;ord();toast(e.message,1)})}
 
 /* ---- онлайн ---- */
 function mch(mods){if(!mods||!mods.length)return '';return '<span class="mcs">'+mods.map(function(m){var t=typeof m==='string'?m:m.t,k=typeof m==='string'?'':m.k;return '<i class="mc'+(k&&k!=='size'?' k':'')+'">'+(k==='milk'?'🥛 ':'')+esc(t)+'</i>'}).join('')+'</span>'}
@@ -447,10 +544,53 @@ function onl(){if(!S){$('k1').innerHTML='<div class="loading">Завантажу
  $('k1').querySelectorAll('.rej').forEach(function(e){e.onclick=function(ev){ev.stopPropagation();reject(e.dataset.r)}});
  $('pre').querySelectorAll('[data-p]').forEach(function(e){e.onclick=function(){e.disabled=true;var p=find(e.dataset.p);act('order.start',{id:e.dataset.p}).then(function(){toast('№ '+(p?p.no:'')+' додано до замовлень')},function(x){e.disabled=false;toast(x.message,1)})}});
  var w=$('wt');w.innerHTML=[5,10,15,20].map(function(x){return '<button class="'+(S.wait===x?'on':'')+'" data-w="'+x+'">'+x+'</button>'}).join('');
+ rdr();
  w.querySelectorAll('button').forEach(function(b){b.onclick=function(){var m=+b.dataset.w;S.wait=m;onl();act('wait.set',{minutes:m}).then(function(){toast('Клієнти в Mini App бачать: очікування ~'+m+' хв')},function(x){toast(x.message,1)})}})}
 function find(id){return (S.online||[]).concat(S.pre||[]).filter(function(o){return o.id===id})[0]}
+/* ---- 10.12 видача: «Готові, чекають видачі», «Видані сьогодні», пошук ---- */
+var goneR={},fq='';
+// латиниця й кирилиця, що виглядають однаково, — одна літера (P/Р, X/Х, A/А …); довжина рядка не змінюється, тож позиції збігів ті самі
+var LK={a:'а',b:'в',c:'с',e:'е',h:'н',k:'к',m:'м',o:'о',p:'р',t:'т',x:'х',y:'у',i:'і'};
+function nrm(v){var s=String(v==null?'':v),r='';for(var i=0;i<s.length;i++){var c=s[i].toLowerCase();if(c.length!==1)c=s[i];if(c==='ё')c='е';r+=LK[c]||c}return r}
+function phd(v){var d=String(v||'').replace(/\D/g,'');if(d.length===12&&d.indexOf('380')===0)d=d.slice(2);return d}
+function hl(text,q){var t=String(text==null?'':text);if(!q)return esc(t);var n=nrm(t),i=n.indexOf(q);if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length))}
+function rmins(iso){return mins(iso||new Date().toISOString())}
+function itemsTxt(o,q){return o.items.map(function(x){return hl(x.n,q)+(x.q>1?' ×'+x.q:'')+((x.mods||[]).length?' <small>('+esc(x.mods.map(function(m){return typeof m==='string'?m:m.t}).join(', '))+')</small>':'')}).join(', ')}
+function payMark(o){var p=Number(o.paid)||0;
+ if(p>0)return o.refunded?'<span class="pm2 rf">↩️ Оплату повернено · '+p+' ₴</span>':'<span class="pm2 on">💳 Оплачено онлайн</span>';
+ return '<span class="pm2 cash">💵 Взяти оплату '+o.total+' ₴</span>'}
+function rdCard(o,q,kind){var w=kind==='ready'?rmins(o.readyAt):0,old=kind==='ready'&&w>=30,ph=q&&q.ph&&o.phone&&phd(o.phone).indexOf(q.ph)>-1;
+ // у результатах пошуку — статус замовлення
+ var stt=q?(kind==='active'?['prep','👨‍🍳 Готується']:kind==='ready'?['wait','🛍 Чекає видачі']:kind==='issued'?['iss','✅ Видано о '+hm(Date.parse(o.issuedAt))]:['unc','❌ Не забрали']):null;
+ return '<div class="rd'+(old?' old':'')+(kind==='issued'||kind==='unclaimed'?' rdx':'')+'" data-id="'+esc(o.id)+'"><div class="bn">'+hl(o.no,q&&q.t)+'</div><div>'+(stt?'<span class="sst '+stt[0]+'">'+stt[1]+'</span>':'')+'<div class="rwho">'+hl(o.name||'Гість',q&&q.t)+(ph?' · <mark>'+esc(o.phone)+'</mark>':'')+'</div><div class="its3">'+itemsTxt(o,q&&q.t)+'</div>'+
+  (kind==='ready'?'<div class="wt">'+(old?'⚠ ':'')+'Готове '+(w<1?'щойно':w+' хв тому')+(o.here?' · на місці':' · із собою')+'</div>'+payMark(o):kind==='issued'?'<div class="wt">Видано о '+hm(Date.parse(o.issuedAt))+'</div>':kind==='unclaimed'?'<div class="wt">Було готове '+fmtDM.format(Date.parse(o.readyAt))+' о '+hm(Date.parse(o.readyAt))+' · гість не прийшов</div>':'<div class="wt">Ще готується</div>'+payMark(o))+'</div>'+
+  '<div class="act3">'+(kind==='ready'?'<button class="iss2" data-i="'+esc(o.id)+'">📦 Видано</button>':kind==='issued'?'<span class="rst2">✅ Видано</span>':kind==='unclaimed'?'<span class="rst2">❌ Не забрали</span>':'<button class="dn" data-d="'+esc(o.id)+'" style="width:auto;margin:0;min-height:48px;padding:0 16px;border-radius:12px">✓ Готово</button>')+'</div></div>'}
+function readyList(){return (S.ready||[]).filter(function(o){return !goneR[o.id]})}
+function rdr(){if(!S)return;var r=readyList(),iss=S.issued||[];
+ $('nr').textContent='Чекають видачі: '+r.length;
+ $('kr').innerHTML=r.length?r.map(function(o){return rdCard(o,null,'ready')}).join(''):'<div class="empty">Немає готових замовлень, що чекають гостя</div>';
+ $('ni').textContent=iss.length;
+ $('ki').innerHTML=iss.length?iss.map(function(o){return rdCard(o,null,'issued')}).join(''):'<div class="empty" style="border:0">Сьогодні ще нічого не видано</div>';
+ $('kr').querySelectorAll('[data-i]').forEach(function(b){b.onclick=function(){issue(b.dataset.i)}});
+ fnd()}
+function issue(id){var o=readyList().filter(function(x){return x.id===id})[0];if(!o)return;goneR[id]=1;rdr();
+ if(fq){fq='';$('fq').value='';$('fqx').hidden=true;fnd()}
+ act('order.issue',{id:id}).then(function(){toast('№ '+o.no+' видано'+(o.name?' · '+o.name:''))},function(e){delete goneR[id];rdr();toast(e.message,1)})}
+// пошук: одне поле, від 2 символів; номер, ім'я, позиції — будь-яка частина, без регістру; телефон — від 3 цифр, без пробілів, дужок, +38 і дефісів
+function fnd(){var box=$('fres'),main=$('onmain');if(!box||!S)return;var raw=fq.trim();
+ if(raw.length<2){box.hidden=true;main.hidden=false;return}
+ var t=nrm(raw).replace(/\s+/g,' '),dig=/^[\d\s()+\-]+$/.test(raw)?phd(raw):'',q={t:t,ph:dig.length>=3?dig:''};
+ var hit=function(o){if(nrm(o.no).indexOf(t)>-1||nrm(o.name).indexOf(t)>-1)return true;if(q.ph&&o.phone&&phd(o.phone).indexOf(q.ph)>-1)return true;return o.items.some(function(x){return nrm(x.n).indexOf(t)>-1})};
+ var all=[];(S.online||[]).filter(function(o){return !gone[o.id]}).forEach(function(o){all.push([o,'active'])});readyList().forEach(function(o){all.push([o,'ready'])});(S.issued||[]).forEach(function(o){all.push([o,'issued'])});(S.unclaimed||[]).forEach(function(o){all.push([o,'unclaimed'])});
+ var res=all.filter(function(x){return hit(x[0])}).sort(function(a,b){return String(b[0].created||'').localeCompare(String(a[0].created||''))});
+ main.hidden=true;box.hidden=false;
+ box.innerHTML=res.length?'<div class="fres-h">Знайдено: '+res.length+' · нові зверху</div><div class="ol">'+res.map(function(x){return rdCard(x[0],q,x[1])}).join('')+'</div>':'<div class="nf"><b>Нічого не знайдено</b><span>Спробуйте номер, ім\'я або останні цифри телефону</span></div>';
+ box.querySelectorAll('[data-i]').forEach(function(b){b.onclick=function(){issue(b.dataset.i)}});
+ box.querySelectorAll('[data-d]').forEach(function(b){b.onclick=function(){ready(b.dataset.d);fq='';$('fq').value='';$('fqx').hidden=true;fnd()}})}
+(function(){var i=$('fq'),x=$('fqx');if(!i)return;i.addEventListener('input',function(){fq=i.value;x.hidden=!fq;fnd()});x.onclick=function(){fq='';i.value='';x.hidden=true;fnd();i.focus()};
+ i.addEventListener('keydown',function(e){if(e.key==='Escape'){fq='';i.value='';x.hidden=true;fnd()}})})();
 function ready(id){var o=find(id);if(!o||gone[id])return;gone[id]=1;delete unacked[id];onl();nav();
- act('order.ready',{id:id}).then(function(){toast('№ '+o.no+' готово · '+(o.name||'гість')+' отримає повідомлення в Telegram')},function(e){delete gone[id];onl();toast(e.message,1)})}
+ act('order.ready',{id:id}).then(function(){toast('№ '+o.no+' готово · '+(o.name||'гість')+' отримає повідомлення в Telegram · тепер у «Готові, чекають видачі»')},function(e){delete gone[id];onl();toast(e.message,1)})}
 function osheet(id){var o=find(id);if(!o)return;if(unacked[id]){delete unacked[id];onl()}var w=S.wait||10,min=mins(o.created),late=mins(o.t0||o.created)>w,d=document.createElement('div');d.className='ov';
  d.innerHTML='<div class="sheet od"><div class="hd"><div><b>№ '+esc(o.no)+'</b><small>'+esc(o.source)+' · '+(min<1?'щойно':'прийнято о '+hm(Date.parse(o.created))+', '+min+' хв тому')+(late?' · ⚠ довше за ~'+w+' хв':'')+'</small></div><h3 style="margin:0"><button>✕</button></h3></div>'+(Number(o.paid)>0?'<div class="paybn on">💳 Оплачено онлайн · '+o.paid+' ₴<small>На касі нічого не брати — гість уже заплатив у застосунку</small></div>':'<div class="paybn cash">💵 Оплата на місці · '+o.total+' ₴<small>Візьміть оплату, коли гість забиратиме замовлення</small></div>')+'<div class="inf"><div><span>Клієнт</span><b>'+esc(o.name||'Гість')+'</b></div><div><span>Телефон</span><b style="white-space:nowrap">'+(o.phone?'<a href="tel:'+esc(o.phone.replace(/[^\d+]/g,''))+'" style="color:inherit">'+esc(o.phone)+'</a>':'—')+'</b></div><div><span>Як отримає</span><b>'+(o.here?'на місці':'із собою')+'</b></div><div><span>Оплата</span><b>'+(Number(o.paid)>0?'<span style="color:var(--ok)">💳 онлайн · '+o.paid+' ₴</span>':'<span style="color:var(--wait)">💵 на місці · '+o.total+' ₴</span>')+'</b></div><div class="wide tmb'+(o.due?' on':'')+'"><span>Коли забере</span><b>'+(o.due?'⏰ О '+esc(o.due.time)+(o.due.date!==S.today?' ('+fmtDM.format(Date.parse(o.due.at))+')':'')+' · приготувати до цього часу':'Якнайшвидше, як буде готово')+'</b></div></div><div class="its2">'+o.items.map(function(x){return '<div><div style="display:block;border:0;padding:0">'+esc(x.n)+(x.q>1?' ×'+x.q:'')+mch(x.mods)+'</div><span>'+(x.p*x.q)+' ₴</span></div>'}).join('')+'</div>'+(o.gift?'<div class="gift">🎁 '+esc(o.gift)+'</div>':'')+(o.comment?'<div class="cm" style="margin-bottom:10px">💬 '+esc(o.comment)+'</div>':'')+'<div class="tt">'+(Number(o.paid)>0?'Оплачено онлайн':'До оплати на касі')+'<span>'+(Number(o.paid)>0?o.paid:o.total)+' ₴</span></div><div class="act2"><button class="g">✓ Готово</button><button class="r">Відхилити</button></div></div>';
  d.onclick=function(e){if(e.target===d||e.target.tagName==='BUTTON'&&e.target.parentNode.tagName==='H3')d.remove()};$('layer').appendChild(d);
@@ -535,11 +675,14 @@ $('nb').onclick=function(){if(!S)return;var g=2,kid=false;
   var bt=this;bt.disabled=true;act('booking.create',{date:S.days[di],time:tm,name:n,phone:ph,guests:g,kids:kid?1:0,note:d.querySelector('#bw').value.trim()}).then(function(r){d.remove();bkDay=di;bkHour=null;bselNo=String(r.no);toast('Бронь додано: '+dayName(di).toLowerCase()+' '+tm+' · '+n+' · '+g+' гост.')},function(e){bt.disabled=false;toast(e.message,1)})}};
 
 /* ---- чеки ---- */
-function rcr(){if(!S){$('rl').innerHTML='<div class="loading">Завантажую…</div>';return}var sh=S.shift||{};
- $('rst').innerHTML='<div><b>'+(sh.count||0)+'</b><span>Чеків за зміну</span></div><div><b>'+(sh.revenue||0)+' ₴</b><span>Виручка'+(sh.online?' · з них Mini App '+sh.online+' ₴':'')+'</span></div><div><b>'+(sh.card||0)+' ₴</b><span>Картка</span></div><div><b>'+(sh.cash||0)+' ₴</b><span>Готівка</span></div>';
- $('rl').innerHTML=S.receipts.length?S.receipts.map(function(r){return '<div class="rc"><b>№ '+esc(r.no)+'</b><div>'+esc(r.items.map(function(x){return x.n+(x.q>1?' ×'+x.q:'')}).join(', '))+'<div class="m">'+esc(r.time)+' · '+(r.here?'на місці':'із собою')+(r.bonus?' · ⭐ +'+r.bonus+' бонусів':'')+'</div></div><span class="pm'+(r.pay==='онлайн'?' on':r.pay==='на місці'?' cash':'')+'">'+(r.pay==='онлайн'?'💳 онлайн':r.pay==='на місці'?'💵 на місці':esc(r.pay))+'</span><b>'+r.sum+' ₴</b></div>'}).join(''):'<div class="empty" style="border:0">Чеків за цю зміну ще немає. Створіть замовлення на «Касі».</div>'}
-$('cs').onclick=function(){if(!S)return;var sh=S.shift||{},top=(sh.top||[]).map(function(t){return t.n+' ×'+t.q}).join(', ')||'—';
- var d=sheet('<h3>Підсумок зміни<button>✕</button></h3><p style="color:var(--mut);margin:-4px 0 12px">Зміна з '+(sh.from?crAt(sh.from):'05:00')+' (05:00 → 05:00)</p><div class="sum2"><div><b>'+(sh.count||0)+'</b><span>Чеків</span></div><div><b>'+(sh.revenue||0)+' ₴</b><span>Виручка</span></div><div><b>'+(sh.card||0)+' ₴</b><span>Картка</span></div><div><b>'+(sh.cash||0)+' ₴</b><span>Готівка у касі</span></div></div>'+(sh.online?'<p style="color:var(--ok);margin:0 0 6px">💳 Оплачено онлайн: '+sh.online+' ₴'+(sh.onlineN?' ('+sh.onlineN+' замовл.)':'')+' — у касі цих грошей немає</p>':'')+(sh.onsite?'<p style="color:var(--mut);margin:0 0 6px">💵 Mini App і бот, оплата на місці: '+sh.onsite+' ₴</p>':'')+'<p style="color:var(--mut)">Найчастіше: '+esc(top)+'</p><button class="big">Закрити</button>');
+function shiftNow(){var sh=Object.assign({},S&&S.shift||{});Q.forEach(function(o){sh.count=(sh.count||0)+1;sh.revenue=(sh.revenue||0)+o.total;if(o.pay==='card')sh.card=(sh.card||0)+o.total;else sh.cash=(sh.cash||0)+o.total});sh.local=Q.length;return sh}
+function qRow(o){var bad=o.st==='bad';return '<div class="rc pend'+(bad?' bad':'')+'"><b>⏳</b><div>'+esc((o.items||[]).map(function(x){return x.n+(x.q>1?' ×'+x.q:'')}).join(', '))+'<div class="m">'+hm(o.ts)+' · '+(o.here?'на місці':'із собою')+' · '+(bad?'⚠️ сервер не прийняв: '+esc(o.err||''):o.st==='sending'?'⏳ відправляється…':'⏳ чекає на відправку')+'</div>'+(bad?'<div class="qa"><button class="mini" data-qr="'+esc(o.cid)+'">Повторити</button><button class="mini" data-qd="'+esc(o.cid)+'">Видалити з планшета</button></div>':'')+'</div><span class="pm'+(o.pay==='cash'?' cash':'')+'">'+esc(o.how||'')+'</span><b>'+o.total+' ₴</b></div>'}
+function rcr(){if(!S&&!Q.length){$('rl').innerHTML='<div class="loading">Завантажую…</div>';return}var sh=shiftNow(),R=S&&S.receipts||[],P=Q.slice().sort(function(a,b){return b.ts-a.ts});
+ $('rst').innerHTML='<div><b>'+(sh.count||0)+'</b><span>Чеків за зміну</span></div><div><b>'+(sh.revenue||0)+' ₴</b><span>Виручка'+(sh.online?' · з них Mini App '+sh.online+' ₴':'')+'</span></div><div><b>'+(sh.card||0)+' ₴</b><span>Картка</span></div><div><b>'+(sh.cash||0)+' ₴</b><span>Готівка</span></div>'+(sh.local?'<div><b>⏳ '+sh.local+'</b><span>На планшеті, чекають на відправку</span></div>':'');
+ $('rl').innerHTML=P.map(qRow).join('')+(R.length?R.map(function(r){return '<div class="rc"><b>№ '+esc(r.no)+'</b><div>'+esc(r.items.map(function(x){return x.n+(x.q>1?' ×'+x.q:'')}).join(', '))+'<div class="m">'+esc(r.time)+' · '+(r.here?'на місці':'із собою')+(r.bonus?' · ⭐ +'+r.bonus+' бонусів':'')+'</div></div><span class="pm'+(r.pay==='онлайн'?' on':r.pay==='на місці'?' cash':'')+'">'+(r.pay==='онлайн'?'💳 онлайн':r.pay==='на місці'?'💵 на місці':esc(r.pay))+'</span><b>'+r.sum+' ₴</b></div>'}).join(''):P.length?'':'<div class="empty" style="border:0">Чеків за цю зміну ще немає. Створіть замовлення на «Касі».</div>');
+ $('rl').querySelectorAll('[data-qr]').forEach(function(b){b.onclick=function(){qRetry(b.dataset.qr)}});$('rl').querySelectorAll('[data-qd]').forEach(function(b){b.onclick=function(){qDrop(b.dataset.qd)}})}
+$('cs').onclick=function(){if(!S&&!Q.length)return;var sh=shiftNow(),top=(sh.top||[]).map(function(t){return t.n+' ×'+t.q}).join(', ')||'—';
+ var d=sheet('<h3>Підсумок зміни<button>✕</button></h3><p style="color:var(--mut);margin:-4px 0 12px">Зміна з '+(sh.from?crAt(sh.from):'05:00')+' (05:00 → 05:00)</p><div class="sum2"><div><b>'+(sh.count||0)+'</b><span>Чеків</span></div><div><b>'+(sh.revenue||0)+' ₴</b><span>Виручка</span></div><div><b>'+(sh.card||0)+' ₴</b><span>Картка</span></div><div><b>'+(sh.cash||0)+' ₴</b><span>Готівка у касі</span></div></div>'+(sh.local?'<p style="color:var(--wait);margin:0 0 6px">⏳ З них на планшеті, ще не відправлено: '+sh.local+' '+plural(sh.local,'чек','чеки','чеків')+'</p>':'')+(sh.online?'<p style="color:var(--ok);margin:0 0 6px">💳 Оплачено онлайн: '+sh.online+' ₴'+(sh.onlineN?' ('+sh.onlineN+' замовл.)':'')+' — у касі цих грошей немає</p>':'')+(sh.onsite?'<p style="color:var(--mut);margin:0 0 6px">💵 Mini App і бот, оплата на місці: '+sh.onsite+' ₴</p>':'')+'<p style="color:var(--mut)">Найчастіше: '+esc(top)+'</p><button class="big">Закрити</button>');
  d.querySelector('.big').onclick=function(){d.remove()}};
 
 /* ---- стоп-лист ---- */
@@ -573,6 +716,15 @@ $('snd').onclick=function(){snd=!snd;lsSet(LSK.snd,snd?'1':'0');sndUI();if(snd)b
 function clock(){var n=Date.now();$('clk').textContent=hm(n);$('dte').textContent=fmtDay.format(n)}
 setInterval(function(){clock();if(started&&view==='on'&&S)onl()},15000);
 sndUI();clock();nav();
+/* PWA: сторінка, шрифти й іконки з кешу без інтернету; нова версія — коли є зв'язок, перезавантаження в тиху хвилину (сесія PIN і черга лишаються) */
+var upd=false;
+function maybeReload(){if(!upd)return;if(OFF||paying||flushing||cart.length||$('layer').querySelector('.ov')){setTimeout(maybeReload,30e3);return}location.reload()}
+function checkVer(){if(OFF||!navigator.onLine)return;fetch('./?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){var m=/var APP_VER='([^']+)'/.exec(t||'');if(m&&m[1]!==APP_VER){upd=true;maybeReload()}}).catch(function(){})}
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){
+ var hadCtl=!!navigator.serviceWorker.controller;
+ navigator.serviceWorker.register('sw.js').then(function(reg){setInterval(function(){if(!OFF)reg.update().catch(function(){})},30*60e3)}).catch(function(){});
+ navigator.serviceWorker.addEventListener('controllerchange',function(){if(!hadCtl){hadCtl=true;return}upd=true;maybeReload()});
+ setInterval(checkVer,30*60e3)}
 if(TOKEN)start();else showLogin('');
 })();
 
