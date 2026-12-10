@@ -287,7 +287,7 @@ body.off #v-on button:not(#fqx),body.off #v-bk #ab,body.off #v-bk #nb,body.off #
 'use strict';
 /* Coffee AI · екран баристи. Дані: n8n «Coffee AI – Barista API» (вхід за PIN, токен баристи). */
 var API='https://exponent-energize-donated.ngrok-free.dev/webhook/barista/';
-var APP_VER='2026-12-11a';
+var APP_VER='2026-12-11b';
 var LSK={tok:'cai_bar_token',snd:'cai_bar_sound',seen:'cai_bar_seen',menu:'cai_bar_menu',state:'cai_bar_state',stateT:'cai_bar_state_t',queue:'cai_bar_queue',peak:'cai_bar_qpeak'};
 var TZ='Europe/Kyiv';
 function $(id){return document.getElementById(id)}
@@ -575,7 +575,10 @@ function rdr(){if(!S)return;var r=readyList(),iss=S.issued||[];
  fnd()}
 function issue(id){var o=readyList().filter(function(x){return x.id===id})[0];if(!o)return;goneR[id]=1;rdr();
  if(fq){fq='';$('fq').value='';$('fqx').hidden=true;fnd()}
- act('order.issue',{id:id}).then(function(){toast('№ '+o.no+' видано'+(o.name?' · '+o.name:''))},function(e){delete goneR[id];rdr();toast(e.message,1)})}
+ (function send(n){act('order.issue',{id:id}).then(function(){toast('№ '+o.no+' видано'+(o.name?' · '+o.name:''))},function(e){
+  /* «Готово» щойно натиснуто, бот ще записує статус: повторюємо тихо, картка вже у «Видані» */
+  if(e.data&&e.data.code==='ready_pending'&&n<40&&!OFF){setTimeout(function(){send(n+1)},3000);return}
+  delete goneR[id];rdr();toast(e.message,1)})})(0)}
 // пошук: одне поле, від 2 символів; номер, ім'я, позиції — будь-яка частина, без регістру; телефон — від 3 цифр, без пробілів, дужок, +38 і дефісів
 function fnd(){var box=$('fres'),main=$('onmain');if(!box||!S)return;var raw=fq.trim();
  if(raw.length<2){box.hidden=true;main.hidden=false;return}
