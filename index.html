@@ -213,6 +213,14 @@ body.off #v-on button:not(#fqx),body.off #v-bk #ab,body.off #v-bk #nb,body.off #
 .paybn.on{background:var(--okbg);color:var(--ok);border:1px solid #2c5a4b}
 .paybn.cash{background:var(--waitbg);color:var(--wait);border:1px solid #5a4320}
 .rc .pm.on{background:var(--okbg);color:var(--ok)}.rc .pm.cash{background:var(--waitbg);color:var(--wait)}
+
+/* 11.12 адаптивність: всі кнопки ≥44 px, номер онлайн-замовлення видно з 1–2 м */
+.seg button,.mini,#v-bk .cbox,#v-bk .mini,.rc .qa .mini{min-height:44px!important}
+.rej{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;top:6px}
+.row .dn,.dn{min-height:48px!important}#v-bk .dh button{min-height:44px!important}.seg button{min-width:44px}
+.row .no{font-size:22px!important;letter-spacing:.02em}
+@media(min-width:701px) and (max-width:1000px){.ib .lbl{display:none}.ib{min-width:50px;padding:0 12px}}
+@media(max-width:700px){.ib{min-width:48px;justify-content:center}.row .no{font-size:24px!important}}
 </style>
 </head>
 <body>
@@ -287,7 +295,7 @@ body.off #v-on button:not(#fqx),body.off #v-bk #ab,body.off #v-bk #nb,body.off #
 'use strict';
 /* Coffee AI · екран баристи. Дані: n8n «Coffee AI – Barista API» (вхід за PIN, токен баристи). */
 var API='https://exponent-energize-donated.ngrok-free.dev/webhook/barista/';
-var APP_VER='2026-12-11b';
+var APP_VER='2026-12-11c';
 var LSK={tok:'cai_bar_token',snd:'cai_bar_sound',seen:'cai_bar_seen',menu:'cai_bar_menu',state:'cai_bar_state',stateT:'cai_bar_state_t',queue:'cai_bar_queue',peak:'cai_bar_qpeak'};
 var TZ='Europe/Kyiv';
 function $(id){return document.getElementById(id)}

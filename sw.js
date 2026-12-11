@@ -2,7 +2,7 @@
    Сторінка: спершу мережа (нова версія підхоплюється сама), без мережі — збережена копія.
    Іконки, маніфест, шрифти: з кешу. Запити до сервера (n8n) не кешуються й не перехоплюються.
    Нова версія сайту: змініть VERSION разом з APP_VER в index.html. */
-const VERSION = 'bar-2026-12-11b';
+const VERSION = 'bar-2026-12-11c';
 const RT = 'bar-runtime';
 const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap';
 const PAGE = new URL('./', self.registration.scope).href;
